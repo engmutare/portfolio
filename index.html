@@ -124,18 +124,37 @@ nav::-webkit-scrollbar{display:none}
 @media(max-width:640px){.sysfig{display:none}.sysm{display:flex}.hgg{grid-template-columns:1fr}.hin input,.calc input{font-size:16px}.hfoot .btn{min-height:44px}summary{padding:15px 0}}
 @media(max-width:520px){body{font-size:17px}.wrap{padding:0 18px}header .wrap{height:52px}nav{gap:16px}.hero{padding:40px 0 48px;gap:32px}.cta .btn{flex:1;text-align:center;min-width:140px}.hg text{font-size:15px}.proof div:nth-child(even){border-right:0}.proof div{padding:14px}.proof b{font-size:1.3rem}.proofsec{padding:24px 0}.sys{padding:44px 0}section{padding:48px 0}.proj{padding:28px 0}.links .btn{flex:1;text-align:center;min-width:130px}.calc label{max-width:none}.steps div{padding:18px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.comp{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:22px}
+.comp>div{background:var(--bg);padding:18px 20px}
+.comp .mono{display:block;margin-bottom:6px}
+.comp h4{font:700 1rem Archivo,sans-serif;margin-bottom:6px}
+.comp p{font-size:.93rem;color:var(--mute)}
+.ev{list-style:none;padding:0;margin-top:14px;display:grid;gap:8px}
+.ev li{display:flex;gap:10px;align-items:baseline;font-size:.93rem;line-height:1.45}
+.ev li::before{content:"✓";font:700 1rem Archivo,sans-serif;color:var(--orange);flex:0 0 auto}
+.ev li.no{color:var(--mute)}
+.ev li.no::before{content:"○";font-weight:400}
+.ev li.part{color:var(--ink)}
+.ev li.part::before{content:"◐"}
+.ach{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:26px}
+.ach div{background:var(--bg);padding:16px 14px}
+.ach b{display:block;font:800 .8rem Archivo,sans-serif;color:var(--orange);letter-spacing:.04em;text-transform:uppercase}
+.ach span{font-size:.86rem;color:var(--mute);display:block;margin-top:6px;line-height:1.4}
+@media(max-width:860px){.comp{grid-template-columns:1fr}.ach{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:520px){.ach{grid-template-columns:1fr 1fr}.ach div{padding:12px}.comp>div{padding:14px}}
+@media(max-width:640px){.ach{grid-template-columns:1fr 1fr}}
 </style>
 </head>
 <body>
 <header><div class="wrap"><b>Itayi Mutare</b>
-<nav aria-label="Primary"><a href="#system">System</a><a href="#work">Work</a><a href="#approach">Approach</a><a href="#toolkit">Toolkit</a><a href="#education">Education</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
+<nav aria-label="Primary"><a href="#system">System</a><a href="#work">Work</a><a href="#competence">Competence</a><a href="#approach">Approach</a><a href="#toolkit">Toolkit</a><a href="#education">Education</a><a href="#about">About</a><a href="#contact">Contact</a></nav></div></header>
 
 <main>
 <section class="hero wrap" style="border:0">
 <div>
 <p class="mono">Electronic and computer engineer, Wrocław, Poland</p>
 <h1>Engineering the bridge between physical systems and software.</h1>
-<p class="lede">Electronic and computer engineering graduate building software across engineering computation, desktop systems and computer vision for real-world technical problems.</p>
+<p class="lede">Electronic and computer engineering graduate building software across engineering computation, desktop systems and computer vision for real-world technical problems. I learn the theory, master the tools, build real things and verify the skills I claim.</p>
 <div class="cta"><a class="btn p" href="#work">Explore my work</a><a class="btn" href="#contact">Get in touch</a></div>
 </div>
 <figure class="fig hg" aria-label="Live demo of dependency tracking">
@@ -160,6 +179,24 @@ nav::-webkit-scrollbar{display:none}
 <p class="dir">Direction: software where calculations, components and results have explicit relationships, so engineers can trace a finding back to its assumptions. The four projects below show the pieces: C++ computation, desktop architecture, computer vision and a distributed data pipeline.</p>
 </div></section>
 
+<section id="competence"><div class="wrap">
+<h2>How I turn knowledge into competence</h2>
+<p class="sub">I do not treat having studied a subject, or having watched a demonstration, as proof that I can do the work. Each skill below is progressed through the same six stages, and only the last two count as demonstrated ability.</p>
+<div class="ach">
+<div><b>1 · Understand</b><span>Learn the principles, equations and limits well enough to state the assumptions behind a result.</span></div>
+<div><b>2 · Observe</b><span>Study worked examples and real systems to see how the theory is applied in practice.</span></div>
+<div><b>3 · Practise</b><span>Run guided exercises and calculations with known expected outcomes and a back-check.</span></div>
+<div><b>4 · Build</b><span>Produce a working artefact: a tested calculation, an application, a trained model or a pipeline.</span></div>
+<div><b>5 · Test &amp; verify</b><span>Check the outcome against defined requirements, reproducible cases and stated limits.</span></div>
+<div><b>6 · Demonstrate</b><span>Show evidence another engineer can inspect, reproduce or challenge.</span></div>
+</div>
+<div class="comp">
+<div><span class="mono">Knowledge acquired</span><h4>Electrical engineering foundations</h4><p>210 ECTS degree, final grade 4.5. Establishes what I have studied, not what I have independently delivered.</p></div>
+<div><span class="mono">Skill practised</span><h4>Engineering computation</h4><p>The live resistive calculation on this page is a reproducible practice case: explicit units, a back-check and stated assumptions.</p></div>
+<div><span class="mono">Competence demonstrated</span><h4>Evidence-bearing work</h4><p>Each project below lists what is evidenced, what is simulated and what remains unsupported. Claims are graded, not assumed.</p></div>
+</div>
+</div></section>
+
 <section id="work" style="background:color-mix(in srgb,var(--bg) 92%,var(--ink))"><div class="wrap">
 <h2>Selected work</h2>
 <p class="sub">Four projects across engineering software, computer vision, numerical computation and data systems.</p>
@@ -174,6 +211,12 @@ nav::-webkit-scrollbar{display:none}
 <dt>Work areas</dt><dd>Native Windows app in Qt 6 and C++, electrical-system diagrams and component modelling, calculation workflows, and early work on linking local tools to cloud services.</dd>
 <dt>Status</dt><dd>Ongoing product development.</dd>
 <dt>Not claimed</dt><dd>Eletai is not presented as a replacement for established electrical packages or as suitable for safety-critical use.</dd></dl>
+<div class="ev" aria-label="Evidence status for Eletai">
+<li>Demonstrated in code: separation of domain logic from Qt presentation, structured results, explicit parameter dependencies and stale-result tracking.</li>
+<li>Practised here: the live dependency-tracking demo above reproduces the stale-result behaviour on a basic resistive case.</li>
+<li class="no">Not yet evidenced publicly: per-feature test status, screenshots or a screen recording.</li>
+<li class="no">Not a simulated installation and not a commissioned electrical system: this is desktop software.</li>
+</div>
 </details>
 </div></article>
 
@@ -187,6 +230,11 @@ nav::-webkit-scrollbar{display:none}
 <dt>Reported results</dt><dd>IoU of about 82.5% and Dice score of about 90.3%.</dd>
 <dt>What they measure</dt><dd>IoU is the overlap between predicted and true lane pixels divided by their union. Dice is twice the overlap divided by the total of both areas. Both score segmentation quality only.</dd>
 <dt>Limits</dt><dd>These metrics do not measure driving or control performance. This was a simulation, not a real-road or deployed system.</dd></dl>
+<div class="ev" aria-label="Evidence status for the thesis">
+<li>Demonstrated: a simulated BMW X5 lane-following pipeline using classical computer vision and a U-Net segmentation model, with reported IoU and Dice results.</li>
+<li class="part">Simulated evidence only: Webots results establish segmentation quality in simulation. They do not establish real-road driving competence.</li>
+<li class="no">Not yet evidenced publicly: official thesis title, segmentation outputs or a demo video.</li>
+</div>
 </details>
 </div></article>
 
@@ -197,6 +245,11 @@ nav::-webkit-scrollbar{display:none}
 <details open><summary>Worked example</summary>
 <div class="two"><div class="calc"><label>Voltage V (V)<input id="cv" type="number" value="230" min="0" step="any"></label><label>Current I (A)<input id="ci" type="number" value="5" min="0" step="any"></label><div id="co" aria-live="polite"></div></div>
 <p style="font-size:.95rem">This is a basic resistive case. Real systems add reactance, temperature, cable length and loading. Stating the assumptions and units with every result lets another engineer reproduce and challenge it, and a fixed expected value makes a regression test possible.</p></div>
+<div class="ev" aria-label="Evidence status for the computation work">
+<li>Demonstrated live: R = V / I and P = V × I with explicit units, a back-check and input validation at zero current.</li>
+<li class="part">Practice, not qualification: this verifies a basic resistive case, not competence in electrical design or safety-critical computation.</li>
+<li class="no">Not yet evidenced publicly: implemented module list and golden regression test cases.</li>
+</div>
 </details>
 </div></article>
 
@@ -209,6 +262,11 @@ nav::-webkit-scrollbar{display:none}
 <dt>Architecture</dt><dd>Docker packages the services and deployment environments. Kafka carries events between components. Airflow orchestrates and manages the processing pipelines. Machine-learning methods find patterns in the data.</dd>
 <dt>Engineering focus</dt><dd>Working across layers, from infrastructure and event-driven communication to analytical processing and orchestrated workflows.</dd>
 <dt>Scope</dt><dd>An architecture exploration. No metrics or production deployments are claimed.</dd></dl>
+<div class="ev" aria-label="Evidence status for Anolix">
+<li>Demonstrable knowledge: component roles for Docker, Kafka, Airflow and machine learning in an event-driven pipeline.</li>
+<li class="no">Not yet evidenced: architecture diagram, data source and ML task, and a clear split between what is implemented and what is planned.</li>
+<li class="no">No metrics or production deployment are claimed.</li>
+</div>
 </details>
 </div></article>
 </div></section>
@@ -221,7 +279,9 @@ nav::-webkit-scrollbar{display:none}
 <div><p class="mono">Step 2</p><h3>Model the problem</h3><p>Equations, algorithms, data structures, diagrams or simulation, whichever fits.</p></div>
 <div><p class="mono">Step 3</p><h3>Implement and verify</h3><p>Build it, test key behaviours and edge cases, and compare against expected results.</p></div>
 <div><p class="mono">Step 4</p><h3>Communicate the result</h3><p>Make assumptions, limits, calculations and conclusions clear to other engineers.</p></div>
-</div></div></section>
+</div>
+<p class="dir" style="color:var(--darkmute)">This is the same progression I use to build competence: understand, observe, practise, build, test &amp; verify, then demonstrate with evidence. A strong theoretical result alone is not enough — the practical task has to work and be inspectable.</p>
+</div></section>
 
 <section id="toolkit"><div class="wrap">
 <h2>Technical toolkit</h2>
